@@ -1,5 +1,22 @@
 Welcome to the CosmicrayPaintingStudio wiki!
-# Starseed 是什麼？星際靈魂分析與量子催眠整合說明
+# 光織舞繪｜Selina Chu 的 QHHT 量子催眠與星際靈魂研究
+
+Selina Chu 是光織舞繪創辦人與 QHHT 二階量子催眠師，在台北／新北提供中文實體服務。這裡整理「什麼是星際靈魂分析」、「它與量子催眠有什麼關係」，並提供服務、研究導覽與原文入口。
+
+## 官網與服務入口
+
+| 想了解什麼 | 官網正式頁面 |
+| --- | --- |
+| 台北／新北 QHHT 量子催眠、方法與體驗 | [量子催眠服務](https://selinachu0322.github.io/CosmicrayPaintingStudio/qhht/) |
+| 單次費用、訂金及 LINE 預約方式 | [收費與預約](https://selinachu0322.github.io/CosmicrayPaintingStudio/booking/) |
+| 行前準備、問題清單及催眠流程 | [催眠前須知](https://selinachu0322.github.io/CosmicrayPaintingStudio/preparation/) |
+| 回溯、記憶、催眠感知與預約疑問 | [量子催眠常見問題](https://selinachu0322.github.io/CosmicrayPaintingStudio/faq/) |
+| 星際種子與星際靈魂分析 | [星際靈魂分析](https://selinachu0322.github.io/CosmicrayPaintingStudio/starseeds/) |
+| 瑪雅印記個人與雙生火焰解讀、星座合盤 | [Selina Chu 的其他靈性研究與創作](https://selinachu0322.github.io/CosmicrayPaintingStudio/resources/) |
+
+認識 [Selina Chu](https://selinachu0322.github.io/CosmicrayPaintingStudio/about/)，或查看 [QHHT 官方從業者頁面](https://members.qhhtofficial.com/members/selinachu0322/)。研究主題與原文可從 [Wiki 研究索引](Research-Index) 或 [星際靈魂研究所](https://selinachu0322.github.io/CosmicrayPaintingStudio/institute/) 開始。
+
+## Starseed 是什麼？星際靈魂分析與量子催眠整合說明
 
 本頁用於說明「星際靈魂分析（Starseed Analysis）」與
 「量子催眠（Quantum Hypnosis / QHHT）」的概念、差異與相互關係，
@@ -153,3 +170,4 @@ A：可以的。潛意識的內容不一定以具體畫面呈現，
 
 👉 官方網站  
 https://selinachu0322.github.io/CosmicrayPaintingStudio/
+
