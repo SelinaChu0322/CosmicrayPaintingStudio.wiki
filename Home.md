@@ -14,7 +14,7 @@ Selina Chu 是光織舞繪創辦人與 QHHT 二階量子催眠師，在台北／
 | 星際種子與星際靈魂分析 | [星際靈魂分析](https://selinachu0322.github.io/CosmicrayPaintingStudio/starseeds/) |
 | 瑪雅印記個人與雙生火焰解讀、星座合盤 | [Selina Chu 的其他靈性研究與創作](https://selinachu0322.github.io/CosmicrayPaintingStudio/resources/) |
 
-認識 [Selina Chu](https://selinachu0322.github.io/CosmicrayPaintingStudio/about/)，或查看 [QHHT 官方從業者頁面](https://members.qhhtofficial.com/members/selinachu0322/)。研究主題與原文可從 [Wiki 研究索引](Research-Index) 或 [星際靈魂研究所](https://selinachu0322.github.io/CosmicrayPaintingStudio/institute/) 開始。
+認識 [Selina Chu](https://selinachu0322.github.io/CosmicrayPaintingStudio/about/)，或查看 [QHHT 官方從業者頁面](https://members.qhhtofficial.com/members/selinachu0322/)。研究主題與原文可從 [Wiki 研究索引](https://github.com/SelinaChu0322/CosmicrayPaintingStudio/wiki/Research%E2%80%90Index) 或 [星際靈魂研究所](https://selinachu0322.github.io/CosmicrayPaintingStudio/institute/) 開始。
 
 ## Starseed 是什麼？星際靈魂分析與量子催眠整合說明
 
