@@ -1,4 +1,4 @@
 - [Wiki 首頁](Home)
-- [研究索引](Research-Index)
+- [研究索引](https://github.com/SelinaChu0322/CosmicrayPaintingStudio/wiki/Research%E2%80%90Index)
 - [光織舞繪官網](https://selinachu0322.github.io/CosmicrayPaintingStudio/)
 - [量子催眠收費與預約](https://selinachu0322.github.io/CosmicrayPaintingStudio/booking/)
